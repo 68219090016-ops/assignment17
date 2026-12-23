@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ติดต่อเรา | ของดีเมืองเพชร</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <strong>ของดีเมืองเพชร</strong>
+    <nav><a href="index.html">หน้าแรก</a><a href="about.html">ความเป็นมา</a><a href="gallery.html">แกลเลอรี</a><a href="table.html">ตารางของดี</a><a href="contact.html" aria-current=page>ติดต่อเรา</a></nav>
+    <button id="theme" type="button">สลับธีม</button>
+  </header>
+  <main>
+    <h1>ติดต่อเรา</h1>
+    <form id="contact" novalidate>
+      <label>ชื่อ-นามสกุล<input id="name" type="text"></label>
+      <label>อีเมล<input id="email" type="email"></label>
+      <label>หัวข้อ<select id="topic"><option value="">เลือกหัวข้อ</option><option>ที่เที่ยว</option><option>ของกิน</option></select></label>
+      <label>ข้อความ<textarea id="message" rows="4"></textarea></label>
+      <button type="submit">ส่งข้อความ</button>
+      <p id="result" role="status"></p>
+    </form>
+    <p>ฟอร์มตัวอย่างนี้ตรวจข้อมูลเท่านั้น ไม่ได้ส่งข้อมูลออกไป</p>
+  </main>
+  <footer>เว็บตัวอย่าง วิชาพื้นฐานการสร้างเว็บไซต์</footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
